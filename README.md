@@ -15,6 +15,20 @@ To build the plugin, simply run:
 make
 ```
 
+### For 64-bit ARM Linux
+
+Ubuntu's own ARM cross-compiler works (tested on Ubuntu 24.04):
+
+```sh
+sudo apt install make gcc-aarch64-linux-gnu lv2-dev
+make clean
+make CC=aarch64-linux-gnu-gcc STRIP=aarch64-linux-gnu-strip
+```
+
+This replaces any PC build in `lpf.lv2/`. Copy that directory to `~/.lv2/` on
+the ARM computer. Built on Ubuntu 24.04, the plugin needs glibc 2.17 or newer
+there.
+
 ## Installation
 
 Copy the built `.lv2` directory to your LV2 plugin directory:
