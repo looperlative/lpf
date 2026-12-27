@@ -21,6 +21,8 @@
     
     doap:name "LV2 Low-Pass Filter" ;
     doap:license <http://spdx.org/licenses/GPL-3.0-only> ;
+    lv2:minorVersion 0 ;
+    lv2:microVersion 1 ;
     
     lv2:port [
         a lv2:AudioPort, lv2:InputPort ;
