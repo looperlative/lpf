@@ -1,0 +1,5 @@
+# Build products
+*.o
+*.so
+lpf.lv2/
+/test_lpf
